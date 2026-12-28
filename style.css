@@ -1,0 +1,7 @@
+body { max-width: 960px; margin: 0; padding: 8px 16px; box-sizing: border-box; background: #333; color: #fff; font: 15px/1.45 "Times New Roman", Times, serif }
+a { color: #ddd } a:hover { color: #fff } nav { padding: 6px 10px; background: #666 } nav b { color: #ffcc66 } h1 { font-size: 28px; margin: 4px 0 } h2 { font-size: 20px }
+table { border-collapse: collapse } td, th { border: 1px solid #888; padding: 3px 8px; text-align: left; vertical-align: top } th { background: #666 }
+.news { border: 1px solid #888; margin: 12px 0; max-width: 720px } .news div { padding: 6px 10px } .news .head { background: #666; display: flex; justify-content: space-between; font-weight: bold }
+.news .who { color: #bbb; font-size: 13px } .comment { border-top: 1px solid #666 }
+.list { columns: 3 180px; padding-left: 28px } img { max-width: 100%; height: auto } .content table { width: 100% }
+.flag { vertical-align: -2px; margin-right: 3px }
